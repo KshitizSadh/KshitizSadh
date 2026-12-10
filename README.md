@@ -4,7 +4,7 @@
 
 ### Cybersecurity | VAPT & SOC Analysis | Security Automation
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kshitiz-dev-sadh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitiz-sadh-1252831bb/)
 [![Profile Views](https://komarev.com/ghpvc/?username=kshitizsadh&label=Profile+Views&color=0e75b6&style=flat-square)](https://github.com/kshitizsadh)
 
 </div>
@@ -38,7 +38,6 @@ Contributed to platform development and authored original challenges across cryp
 
 **URL Attack Detector**
 Machine learning–based phishing URL classifier (Python, scikit-learn, Flask) delivered as an offline-capable PWA, extracting 18+ features for classification, ~98.7% accuracy on held-out data.
-[Repository →](https://github.com/KshitizSadh/url-attack-detector)
 
 ---
 
@@ -71,6 +70,6 @@ Machine learning–based phishing URL classifier (Python, scikit-learn, Flask) d
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/kshitiz-dev-sadh) — open to VAPT and SOC/blue team opportunities in Delhi NCR.
+[LinkedIn](https://www.linkedin.com/in/kshitiz-sadh-1252831bb/) — open to VAPT and SOC/blue team opportunities in Delhi NCR.
 
 </div>
