@@ -24,13 +24,16 @@ Currently pursuing entry-level roles across two tracks:
 
 ## Featured Work
 
-**AI Security Alert Triage Assistant**
+**[AI Security Alert Triage Assistant](https://github.com/KshitizSadh/ai-security-triage)**
 Local SOC pipeline built on Wazuh + Ollama (Llama 3.1 8B, DeepSeek-R1) that ingests security alerts, applies MITRE ATT&CK mapping, and generates LLM-assisted triage summaries — fully self-hosted, no external API dependency. Delivered as a 12-day build-in-public challenge.
 
-**Wazuh SIEM Home Lab**
+**[AegisRecon](https://github.com/KshitizSadh/AegisRecon)**
+Scope-first attack surface intelligence and bug bounty recon framework (Python, Typer CLI, SQLite, REST API). Deny-by-default scope validation, plugin architecture, asset tracking and change monitoring, with ProjectDiscovery tool integration (httpx, subfinder, naabu, katana, dnsx, nuclei) and gitleaks secret scanning.
+
+**[Wazuh SIEM Home Lab](https://github.com/KshitizSadh/wazuh-siem-project)**
 Multi-host detection lab (Windows 11 agent → Ubuntu Server 22.04 manager) with tuned File Integrity Monitoring rules, including real-time detection validated against `hosts` file tampering (Rule 550).
 
-**vulnsplain**
+**[vulnsplain](https://github.com/KshitizSadh/vulnsplain)**
 Static analysis triage tool combining Bandit (SAST) with LLM-based explanation and CWE mapping, built to make SAST findings more actionable for developers.
 
 **Shadow Network / Razzify — CTF Platform**
